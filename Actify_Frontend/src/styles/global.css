@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap');
+
+:root {
+  font-family: 'DM Sans', Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  color: #202b3d;
+  background: #f4f7fc;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  --navy: #173454;
+  --navy-soft: #244b68;
+  --ink: #202b3d;
+  --muted: #7f899a;
+  --line: #e9edf3;
+  --surface: #ffffff;
+  --blue: #5478e8;
+  --blue-soft: #edf2ff;
+  --teal: #48bfb3;
+  --teal-soft: #e8f8f6;
+  --green: #24a47b;
+  --green-soft: #e8f7f1;
+  --violet: #8b72dc;
+  --violet-soft: #f1edff;
+  --orange: #e59a44;
+  --orange-soft: #fff4e8;
+  --shadow: 0 8px 24px rgba(27, 43, 68, .055);
+  --theme-accent: #167da8;
+  --theme-accent-hover: #126b91;
+  --theme-accent-light: #3f96ba;
+  --theme-soft: #f4f6f8;
+  --theme-border: #dce3e9;
+  --theme-ring: rgba(39, 113, 145, .2);
+  --theme-shadow: rgba(27, 43, 68, .12);
+  --theme-avatar: #f0f3f6;
+  --sidebar-background: linear-gradient(155deg, #e0f5ff, #c8eafa 58%, #b7e3f3);
+  --sidebar-text: #244c63;
+  --sidebar-muted: #56778a;
+  --sidebar-strong: #1d4055;
+  --sidebar-border: rgba(39, 110, 143, .17);
+  --sidebar-switch-background: rgba(47, 133, 167, .12);
+  --sidebar-hover-background: rgba(255, 255, 255, .58);
+  --sidebar-active-background: rgba(73, 177, 218, .2);
+  --sidebar-accent: #167da8;
+  --sidebar-badge-background: #c0e9f7;
+  --sidebar-badge-text: #167da8;
+  --sidebar-shadow: rgba(39, 113, 148, .14);
+}
+
+* { box-sizing: border-box; }
+html { min-width: 320px; scroll-behavior: smooth; }
+body { margin: 0; min-width: 320px; min-height: 100vh; background: #f4f7fc; }
+button, input, select, textarea { font: inherit; }
+button { cursor: pointer; }
+button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 3px solid var(--theme-ring); outline-offset: 2px; }
+a { color: inherit; text-decoration: none; }
+::selection { background: #dff4f2; color: #1d4e59; }
